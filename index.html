@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Task Manager Pro</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/dark.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <header class="app-header">
+    <h1>Task Manager Pro</h1>
+    <button id="darkModeToggle">🌙 Dark Mode</button>
+  </header>
+
+  <main class="app-main">
+
+    <!-- Add Task Form -->
+    <section class="add-task-section">
+      <input type="text" id="taskTitle" placeholder="Task title">
+      <select id="taskPriority">
+        <option value="low">Low</option>
+        <option value="medium" selected>Medium</option>
+        <option value="high">High</option>
+      </select>
+      <input type="date" id="taskDueDate">
+      <select id="taskType">
+        <option value="personal">Personal</option>
+        <option value="office">Office</option>
+      </select>
+      <button id="addTaskBtn">Add Task</button>
+    </section>
+
+    <!-- Search & Filter -->
+    <section class="controls-section">
+      <input type="text" id="searchInput" placeholder="Search tasks...">
+      <select id="filterStatus">
+        <option value="all">All</option>
+        <option value="active">Active</option>
+        <option value="completed">Completed</option>
+      </select>
+      <select id="filterPriority">
+        <option value="all">All Priorities</option>
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+      </select>
+    </section>
+
+    <!-- Loading Indicator -->
+    <div id="loadingIndicator" class="hidden">Loading...</div>
+
+    <!-- Task List -->
+    <section class="task-list-section">
+      <ul id="taskList"></ul>
+    </section>
+
+    <!-- Statistics -->
+    <section class="stats-section">
+      <p>Total: <span id="statTotal">0</span></p>
+      <p>Completed: <span id="statCompleted">0</span></p>
+      <p>Active: <span id="statActive">0</span></p>
+    </section>
+
+    <!-- Import / Export -->
+    <section class="io-section">
+      <button id="exportBtn">Export JSON</button>
+      <input type="file" id="importFile" accept="application/json">
+      <button id="importBtn">Import JSON</button>
+      <button id="fetchSampleBtn">Load Sample Tasks (fetch)</button>
+    </section>
+
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

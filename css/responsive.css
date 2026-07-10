@@ -1,0 +1,16 @@
+@media (max-width: 600px) {
+  .app-main {
+    padding: 0 8px;
+  }
+
+  .add-task-section,
+  .controls-section,
+  .io-section {
+    flex-direction: column;
+  }
+
+  .task-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

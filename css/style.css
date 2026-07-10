@@ -1,0 +1,118 @@
+* {
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #333;
+    min-height: 100vh;
+}
+
+h1 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #ffffff;
+    font-size: 32px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    background: #ff6b6b;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #ff4757;
+    transform: scale(1.05);
+}
+
+input,
+select {
+    padding: 10px;
+    border: 2px solid #dcdde1;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+    border-color: #6c5ce7;
+    box-shadow: 0 0 8px rgba(108, 92, 231, 0.4);
+}
+
+ul#taskList {
+    list-style: none;
+    padding: 0;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+.task-item {
+    background: #ffffff;
+    margin: 12px 0;
+    padding: 15px 18px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+    transition: 0.3s;
+}
+
+.task-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+
+.task-item.completed {
+    background: #e8f5e9;
+}
+
+.task-item.completed span.title {
+    text-decoration: line-through;
+    color: #777;
+}
+
+.priority-high {
+    border-left: 8px solid #ff3b30;
+    background: #fff5f5;
+}
+
+.priority-medium {
+    border-left: 8px solid #ff9500;
+    background: #fffaf0;
+}
+
+.priority-low {
+    border-left: 8px solid #34c759;
+    background: #f0fff4;
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .task-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    button,
+    input,
+    select {
+        width: 100%;
+    }
+}

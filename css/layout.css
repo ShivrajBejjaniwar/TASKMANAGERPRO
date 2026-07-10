@@ -1,0 +1,65 @@
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 28px;
+    background: linear-gradient(135deg, #6c5ce7, #00b894);
+    color: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+.app-main {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.add-task-section,
+.controls-section,
+.io-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f8f9ff;
+    border: 2px solid #d6dcff;
+    border-radius: 12px;
+}
+
+.stats-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    background: linear-gradient(135deg, #00b894, #00cec9);
+    color: white;
+    padding: 16px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 16px;
+    box-shadow: 0 6px 15px rgba(0, 184, 148, 0.3);
+}
+
+.task-item .actions {
+    display: flex;
+    gap: 8px;
+}
+
+.task-item .actions button {
+    margin-left: 0;
+    padding: 8px 14px;
+    border-radius: 8px;
+    background: #6c5ce7;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.task-item .actions button:hover {
+    background: #4834d4;
+    transform: scale(1.05);
+}

@@ -1,0 +1,5 @@
+[
+  { "title": "Read JavaScript book", "priority": "medium", "type": "personal", "dueDate": "2026-07-15" },
+  { "title": "Prepare quarterly report", "priority": "high", "type": "office", "dueDate": "2026-07-12" },
+  { "title": "Water the plants", "priority": "low", "type": "personal", "dueDate": "" }
+]
